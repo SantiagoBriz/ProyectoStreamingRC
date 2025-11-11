@@ -3,3 +3,12 @@
     margin: 0;
     box-sizing: border-box;
 }
+:root{
+    --color-primary:#eb5e28;
+    --background-color-dark:#252422;
+    --background-color-light:#474842;
+    --text-color-secondary:#ccc6ba;
+    --text-color-primary:#fffdf1;
+    /* --font-primary:;
+    --font-secondary:; */
+}
