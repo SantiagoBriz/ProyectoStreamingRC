@@ -3,3 +3,92 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+:root{
+    --color-primary:#eb5e28;
+    --background-color-dark:#252422;
+    --background-color-light:#474842;
+    --text-color-secondary:#ccc6ba;
+    --text-color-primary:#fffdf1;
+    /* --font-primary:;
+    --font-secondary:; */
+}
+
+body {
+    flex-direction: column;
+    background: #0A1931;
+    background: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
+    padding: 40px;
+}   
+
+
+
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color-dark) ;
+    width: 700px;
+    padding: 30px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+
+
+/* ACA MODIFICO EL COLOR DE LOS CAMPOS DEL INPUT, EN SU FORMA NORMAL Y EN SU TRANCISION */
+.form-control {
+    background-color: var(--background-color-light);
+    color: var(--text-color-primary) !important;
+}
+.form-control:focus{
+    background-color: var(--background-color-light);
+}
+
+.label-color{
+    color: var(--text-color-primary) !important;
+}
+
+/* ACA CAMBIO EL COLOR DE LA ETIQUETA A */
+.registrarme{
+    color: var(--text-color-secondary) !important;
+  text-decoration: none; /* opcional, quita subrayado */
+}
+
+
+/* MODIFICO COLOR Y TRANCISION DEL BOTON INICIAR SESION */
+.btn {
+    background-color: #0A1931 ;
+    border: none;
+    color: #4A7FA7;
+    font-weight: 950;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--text-color-primary);
+    color:  #0A1931;
+}
+
+/* ACA MODIFICO TODO LO DEL MODAL DE REGISTRARSE */
+
+.contenedorModal{
+    background: #0A1931;
+    background: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
+}
+
+.modal-header{
+    background-color: var(--background-color-dark);
+}
+
+.modal-title{
+    color: var(--text-color-primary);
+}
+
+.modal-body{
+    background-color: var(--background-color-dark);
+}
+
+.modal-footer{
+    background-color: var(--background-color-dark);
+}
