@@ -14,8 +14,8 @@
 
 
 <body class=" d-flex justify-content-center align-items-center  ">
-  <h1 class="iniciarSesion">INICIA SESION!</h1>
   <div class="contenedor conteiner-lg shadow-lg rounded ">
+    <h2 class="iniciarSesion text-center">INICIAR SESION</h2>
     <div class="form-floating mb-3 mt-5">
       <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
       <label class="label-color" for="floatingInput">Direccion de mail</label>
@@ -24,13 +24,31 @@
       <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
       <label class="label-color" for="floatingPassword">Contraseña</label>
     </div>
-    <button type="button" class="btn btn-success w-100">Iniciar sesion</button>
+    <button type="button" class="boton btn-success ">Iniciar sesión</button>
     <hr>
-    <div class="text-center mt-3">
+    <div class=" contenedorRegistrarme text-center mt-3">
+      <h6 class="textoRegistrarse">No tenes una cuenta?</h6>
       <a href="#" class="registrarme" data-bs-toggle="modal" data-bs-target="#exampleModal">
-        REGISTRARME
+        REGISTRATE ACA
       </a>
     </div>
+    <hr>
+    <p class="registrarConALgunaApp pt-5 ">Registrate con estas aplicaciones!</p>
+    <div class="contenedorParaRegistrarseConApps">
+      <div class="contenedorLoginConApps apps">
+        <a href=""><img class="logos" src="/assets/image/logo-google.png" alt="Logo de google"></a>
+        <p class="registrarseApps pe-3"> Continuar con Google </p>
+      </div>
+      <div class="contenedorLoginConApps apps">
+        <a href=""><img class="logos " src="../assets/image/logo-facebook.png" alt="Logo de facebook"></a>
+        <p class="registrarseApps"> Continuar con Facebook </p>
+      </div>
+      <div class="contenedorLoginConApps ">
+        <a href=""><img class="logos insta " src="../assets/image/logo-instagram.jpg" alt="Logo de instagram"></a>
+        <p class="registrarseApps inst "> Continuar con Instagram </p>
+      </div>
+    </div>
+
     <!-- Button trigger modal -->
 
 

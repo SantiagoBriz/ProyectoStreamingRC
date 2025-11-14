@@ -15,23 +15,72 @@
 }
 
 body {
+    display: flex;
     flex-direction: column;
     background: #0A1931;
     background: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
     padding: 40px;
 }   
 
-
+.iniciarSesion{
+    color: var(--text-color-primary);
+    margin-bottom: 0;   
+}
 
 
 .contenedor {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     background-color: var(--background-color-dark) ;
-    width: 700px;
+    width: 400px;
+    height: 650px;
     padding: 30px;
     margin-top: 50px;
     border-radius: 10px;
+}
+
+hr{
+    color: var(--text-color-primary);
+}
+
+.contenedorRegistrarme{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.textoRegistrarse{
+    color: var(--text-color-primary);
+}
+
+
+/* ACA DISEÑO PARA CONTINUAR CON FACEBOOK, GOOGLE, ETC */
+.contenedorLoginConApps{
+    display: flex;
+    border-radius: 10px;
+    height: 50px;
+    border: solid white 1px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.contenedorLoginConApps > p {
+    margin-bottom: 0;
+}
+
+.registrarseApps{
+    color: var(--text-color-secondary);
+    font-size: 15px;
+}
+
+.logos{
+    height: 35px;
+    border-radius: 50%;
+}
+
+.apps{
+    margin-bottom: 5px;
 }
 
 
@@ -57,18 +106,22 @@ body {
 
 
 /* MODIFICO COLOR Y TRANCISION DEL BOTON INICIAR SESION */
-.btn {
+
+.boton {
     background-color: #0A1931 ;
     border: none;
-    color: #4A7FA7;
+    color: var(--text-color-primary);
     font-weight: 950;
     transition: 0.3s;
+    height: 50px;
 }
 
-.btn:hover {
+.boton:hover {
     background-color: var(--text-color-primary);
     color:  #0A1931;
 }
+
+
 
 /* ACA MODIFICO TODO LO DEL MODAL DE REGISTRARSE */
 
@@ -92,3 +145,47 @@ body {
 .modal-footer{
     background-color: var(--background-color-dark);
 }
+
+.registrarConALgunaApp{
+    color: white;
+    display: none;
+}
+
+
+
+
+@media (max-width: 425px){
+    
+    .contenedor{
+        width: 300px;
+        height: 650px ;
+        align-items: center;
+        padding: 10px;
+    }
+    .contenedorLoginConApps{
+        display: flex;
+        flex-direction: row;
+        border: none;
+    }
+    .form-floating{
+        width: 250px;
+    }
+    .boton{
+        width: 250px;
+    }
+    .registrarseApps{
+        display: none;
+    }
+    .registrarConALgunaApp{
+        display: block;
+        font-size:15px;
+    }
+    .iniciarSesion{
+        font-size: 20px;
+    }
+    .contenedorParaRegistrarseConApps{
+        display: flex;
+        gap: 30px;
+    }
+    
+}   
