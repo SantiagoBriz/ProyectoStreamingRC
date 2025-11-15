@@ -19,19 +19,13 @@ body{
     font-size: 700;
     font-weight: 500;
     transform: scale(1.1);
-    transition: all 0.2s ease; 
+    transition: all 0.1s ease; 
 }
 input{
     background-color: var(--background-color-light) !important;
     border: 1px solid white !important;
     
 }
-input:hover{
-     color: var(--text-color-primary) !important;
-    transform: scale(1.1);
-    transition: all 0.2s ease;
-}
-
 .btn{
     background-color: var(--background-color-light) !important;
     border: 1px solid white !important;
@@ -41,3 +35,16 @@ input:hover{
   display: flex;
   justify-content: end;
 }
+
+
+@media (max-width:768px){
+    .icono, .Login{
+        display: none;
+    }
+}
+/* @media (max-width:768px){
+    .navbar-toggler-icon{
+        display: flex;
+        justify-content: space-between;
+    }
+} */
