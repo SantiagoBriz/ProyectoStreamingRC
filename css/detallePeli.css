@@ -4,9 +4,47 @@
     box-sizing: border-box;
 }
 body{
-    background-color: var(--color-primary);
+ 
+    background-image: url(https://ntvb.tmsimg.com/assets/p159800_v_h10_aa.jpg?w=960&h=540);
+    background-size: cover;
+    position: relative;
 }
-.TituloPelicula{
-    color: red;
-    
+.container-fluid{
+    bottom: 0;
+    left: 0;
+}
+
+
+.edad, .duracion, .añopublicado, .calidad, .categoria{
+    padding: 10;
+    font-weight: 500;
+
+}
+.btn1{
+    background-color: var(--background-color-light);
+    color: white;
+    width: 250px;
+    height: 50px;;
+    border-radius: 5px;
+}
+.btn2{
+    background-color: var(--background-color-light);
+    color: white;
+    width: 65px;
+    height: 50px;;
+    border-radius: 5px;
+    font-size: larger;
+
+}
+.btn1:hover, .btn2:hover{
+    background-color: white;
+    font-size: 700;
+    font-weight: 500;
+    transform: scale(1.1);
+    transition: all 0.4s ease;
+    color: black;
+    border: none;
+}
+.descripcion {
+    max-width: 50%;
 }
