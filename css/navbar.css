@@ -19,7 +19,7 @@ body{
     font-size: 700;
     font-weight: 500;
     transform: scale(1.1);
-    transition: all 0.1s ease; 
+    transition: all 0.3s ease; 
 }
 input{
     background-color: var(--background-color-light) !important;
@@ -42,9 +42,3 @@ input{
         display: none;
     }
 }
-/* @media (max-width:768px){
-    .navbar-toggler-icon{
-        display: flex;
-        justify-content: space-between;
-    }
-} */
