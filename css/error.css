@@ -19,7 +19,7 @@
 }
 
 .img-error {
-    width: 65%;
+    width: 70%;
 }
 
 #btn-error {
@@ -32,4 +32,10 @@
     background-color: gray;
     color: #7abbd7;
     border: solid #7abbd7 1px;
+}
+
+@media (max-width: 600px) {
+    .img-error {
+        width: 100%;
+    }
 }
