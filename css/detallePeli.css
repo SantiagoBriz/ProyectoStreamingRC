@@ -87,6 +87,7 @@ body{
 .descripcion {
     max-width: 50%;
 }
+
 .imagenes{
     background-color: black;
     display: flex;
