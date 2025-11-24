@@ -10,16 +10,15 @@ body{
 }
 .navbar{
     background-color: rgba(0, 0, 0, 0.5);
+    padding-right:30px;
 }
 .navbar-brand, .nav-link, .btn{
     color: var(--text-color-secondary) !important;
 }
 .nav-link:hover, .btn:hover{
     color: var(--text-color-primary) !important;
-    font-size: 700;
-    font-weight: 500;
-    transform: scale(1.1);
-    transition: all 0.3s ease; 
+    font-weight: 500px;
+    transition: all 0.2s ease; 
 }
 input{
     background-color: var(--background-color-light) !important;
@@ -36,9 +35,39 @@ input{
   justify-content: end;
 }
 
+.form-control::placeholder{
+    color: snow !important;
 
-@media (max-width:768px){
+}
+
+@media (max-width:430px){
     .icono, .Login{
         display: none;
+    }
+    .navbar-toggler-icon{
+        display: flex;
+        justify-content: space-between;
+    }
+    .navbarMedia{
+        position: fixed;
+        right: 0;
+        margin-right: 8px;
+    }
+}
+
+@media (max-width:780px){
+
+    /* Ocultás lo que ya tenés */
+    .icono, .Login, .navbar-item, .categorias{
+        display: none !important;
+    }
+
+    /* Asegura que el botón se vaya a la derecha de la navbar */
+    .navbarMedia{
+        margin-left: auto !important;
+        position: fixed;
+        display: block;
+        margin-right: 0 !important;
+        order: 100; /* lo manda al final del flex */
     }
 }

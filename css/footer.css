@@ -12,6 +12,16 @@ body {
     min-height: 100vh;
 }
 
+.Footercontainer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-col {
+    padding-left: 30px;
+}
+
 footer {
     background: linear-gradient(145deg, #141414, #1c1c1c);
     padding: 20px;
@@ -56,28 +66,83 @@ footer {
     color: blue;
 }
 
-.footer-bottom {
+.footer-bottom1 {
     text-align: center;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
-    margin-top: 40px;
-    padding-top: 20px;
-    font-size: 0.9rem;
+    padding-top: 10px;
+    font-size: 0.7rem;
     color: white;
 }
 
-@media (max-width: 900px) {
+.footer-bottom2 {
+    display: none;
+}
+
+@media (max-width: 780px) {
     footer {
-        justify-content: center;
-        gap: 30px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+        padding: 40px 20px;
+    }
+
+    .Footercontainer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        width: 100%;
+        max-width: 700px;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+    .footer-links a {
+        margin: 10px 0;
+    }
+
+    .footer-bottom2 {
+        display: block;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 10px;
+        font-size: 0.7rem;
+        color: white;
+    }
+
+    .footer-bottom1 {
+        display: none;
     }
 }
 
-@media (max-width: 600px) {
+
+@media (max-width: 430px) {
 
     footer {
         flex-direction: column;
         align-items: center;
         text-align: center;
+    }
+
+    .Footercontainer {
+        display: flex;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-bottom1 {
+        display: none;
+    }
+
+    .footer-bottom2 {
+        display: block;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 10px;
+        font-size: 0.7rem;
+        color: white;
     }
 
     .footer-col h3::after {
@@ -86,6 +151,16 @@ footer {
     }
 
     .footer-links a {
-        margin: 5px 0;
+        margin: 15px 0;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    .textP {
+        display: none;
     }
 }
