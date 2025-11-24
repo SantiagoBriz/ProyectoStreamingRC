@@ -34,7 +34,13 @@
     border: solid #7abbd7 1px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 780px) {
+    .img-error {
+        width: 100%;
+    }
+}
+
+@media (max-width: 430px) {
     .img-error {
         width: 100%;
     }
