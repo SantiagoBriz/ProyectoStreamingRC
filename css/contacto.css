@@ -118,7 +118,7 @@ button:hover {
     color: var(--text-color-secondary);
 }
 
-/* Tablets */
+
 @media (max-width: 780px) {
     .navbar {
         padding: 15px 20px;
@@ -134,7 +134,7 @@ button:hover {
     }
 }
 
-/* Teléfonos medianos */
+
 @media (max-width: 480px) {
     .navbar h1 {
         font-size: 22px;
