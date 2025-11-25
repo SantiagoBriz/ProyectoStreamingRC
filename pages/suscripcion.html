@@ -1,16 +1,121 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="../css/suscripcion.css">
-    <link rel="stylesheet" href="../css/base.css">
 
- </head>
-  <body>
-    <h1>Hello, world!</h1>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suscripcion SolVix</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap">
+  <link rel="stylesheet" href="../css/suscripcion.css">
+  <link rel="stylesheet" href="../css/base.css">
+
+</head>
+
+<body>
+  <section class="pricing-section">
+    <div class="current-plan">SolVix planes</div>
+    <h1>Planes que SolVix te brinda</h1>
+
+    <div class="plans">
+
+      <!-- PLAN BÁSICO -->
+      <div class="plan">
+        <h2>Basico</h2>
+
+        <div class="price">
+          $8.999 al mes
+          <div class="sub">Sin impuestos incluidos</div>
+        </div>
+
+        <ul>
+          <li>Calidad de audio y video <h5>Buena</h5>
+          </li>
+          <li>Resolucion <h5>720p HD</h5>
+          </li>
+          <li>Dispositivos compatibles <h5>TV,computadoras,telefonos,tablet.</h5>
+          </li>
+          <li>Dispositivos del hogar que pueden ver SolVix <h3>1</h3>
+          </li>
+          <li>Dispositivos de descarga <h3>1</h3>
+          </li>
+        </ul>
+      </div>
+
+
+      <!-- PLAN ESTANDAR -->
+      <div class="plan featured">
+        <h2>Estandar</h2>
+
+        <div class="price">
+          $14.999 al mes
+          <div class="sub">Sin impuestos incluidos</div>
+        </div>
+
+        <ul>
+          <li>Calidad de audio y video <h5>Buena</h5>
+          </li>
+          <li>Resolucion <h5>1080p Full HD</h5>
+          </li>
+          <li>Dispositivos compatibles <h5>TV,computadora,telefono,tablet.</h5>
+          </li>
+          <li>Dispositivos del hogar que pueden ver SolVix <h3>2</h3>
+          </li>
+          <li>Dispositivos de descarga <h3>2</h3>
+          </li>
+        </ul>
+
+      </div>
+
+
+      <!-- PLAN PREMIUM -->
+      <div class="plan">
+        <h2>Premium</h2>
+
+        <div class="price">
+          $19.999 al mes
+          <div class="sub">Sin impuestos incluidos</div>
+        </div>
+
+        <ul>
+          <li>Calidad de audio y video <h5>Optima</h5>
+          </li>
+          <li>Resolucion <h5>4K Ultra HD + HDR</h5>
+          </li>
+          <li>Dispositivos compatibles <h5>TV,computadora,telefono,tablet.</h5>
+          </li>
+          <li>Dispositivos del hogar que pueden ver SolVix <h3>4</h3>
+          </li>
+          <li>Dispositivos de descarga <h3>6</h3>
+          </li>
+        </ul>
+
+
+      </div>
+    </div>
+    <!-- FORMULARIO DE CONTACTO / ELECCIÓN DE PLAN -->
+    <section class="form-section">
+      <h2>Completa tus datos para continuar</h2>
+
+      <form class="form-box">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="text" placeholder="Tu apellido" required>
+        <input type="email" placeholder="Tu correo electrónico" required>
+        <input type="password" placeholder="Tu contraseña" required>
+
+
+        <select required>
+          <option value="" disabled selected>Elegí un plan</option>
+          <option value="basico">Básico</option>
+          <option value="estandar">Estándar</option>
+          <option value="premium">Premium</option>
+        </select>
+
+        <button type="submit" formaction="." class="btn-form">
+          Enviar
+        </button>
+      </form>
+    </section>
+  </section>
+</body>
+
 </html>
