@@ -1,6 +1,44 @@
-*{ padding:0; 
-    margin:0; 
-    box-sizing:border-box; 
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background: var(--background-gradiant);
+}
+.solvix{
+    height: 60px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+.navbar{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding-right: 30px;
+    position: relative;      
+}
+.navbar-brand, .nav-link, .btn{
+    color: var(--text-color-secondary) !important;
+}
+.nav-link:hover, .btn:hover{
+    color: var(--text-color-primary) !important;
+    font-weight: 500px;
+    transition: all 0.2s ease; 
+}
+input{
+    background-color: var(--background-color-light) !important;
+    border: 1px solid white !important;
+    
+}
+.btn{
+    background-color: var(--background-color-light) !important;
+    border: 1px solid white !important;
+    
+}
+.icono{
+  display: flex;
+  justify-content: end;
 }
     body{ 
         background: var(--background-gradiant); 

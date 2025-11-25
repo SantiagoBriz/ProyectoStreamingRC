@@ -66,6 +66,12 @@ footer {
     color: blue;
 }
 
+.img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50px;
+}
+
 .footer-bottom1 {
     text-align: center;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -77,6 +83,38 @@ footer {
 .footer-bottom2 {
     display: none;
 }
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Colores de redes */
+.facebook { background: #1877f2; }
+.instagram { background: #e4405f; }
+.twitter { background: #000; }
+.youtube { background: #ff0000; }
+
+/* Hover */
+.social-icons a:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
 
 @media (max-width: 780px) {
     footer {
