@@ -66,6 +66,12 @@ footer {
     color: blue;
 }
 
+.img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50px;
+}
+
 .footer-bottom1 {
     text-align: center;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
