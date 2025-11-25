@@ -3,3 +3,83 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+:root {
+    --color-primary: #0a1931;
+    --color-secondary: #000000;
+    --background-color-dark: #252422;
+    --background-color-light: #474842;
+    --text-color-secondary: #ccc6ba;
+    --text-color-primary: #fffdf1;
+    --background-gradiant: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
+    --font-primary: "Stack Sans Text", sans-serif;
+    --font-secondary: "Roboto";
+    --border-radius: 8px;
+
+}
+
+body {
+    background-color: var(--color-primary)
+}
+
+
+.container {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #141414, #1c1c1c);
+    padding: 20px;
+    border-radius:  20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+h1,
+h2 {
+    text-align: center;
+    color: white;
+}
+
+
+p {
+    color: black;
+    text-align: center;
+}
+
+.pcont {
+    color: white;
+    text-align: center;
+}
+
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+
+.member {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+
+.member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 780px) {}
+
+@media (max-width: 430px) {
+    .member {
+        flex-direction: column;
+    }
+}
+
+
