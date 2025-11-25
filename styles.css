@@ -73,11 +73,11 @@ a {
 }
 
 .carousel-indicators [data-bs-target] {
-    background-color: #fff !important;  /* puntitos blancos */
+    background-color: #fff !important; 
 }
 
 .carousel-indicators .active {
-    background-color: #bbb !important;  /* puntito activo gris claro */
+    background-color: #bbb !important;  
 }
 
 .banner-promocion{
