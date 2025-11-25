@@ -8,9 +8,15 @@ body{
     width: 100%;
     background: var(--background-gradiant);
 }
+.solvix{
+    height: 60px;
+    border-radius: 100%;
+    object-fit: cover;
+}
 .navbar{
     background-color: rgba(0, 0, 0, 0.5);
-    padding-right:30px;
+    padding-right: 30px;
+    position: relative;      
 }
 .navbar-brand, .nav-link, .btn{
     color: var(--text-color-secondary) !important;
@@ -40,34 +46,36 @@ input{
 
 }
 
-@media (max-width:430px){
+@media (min-width:430px){
     .icono, .Login{
         display: none;
     }
-    .navbar-toggler-icon{
-        display: flex;
-        justify-content: space-between;
-    }
+
     .navbarMedia{
-        position: fixed;
-        right: 0;
-        margin-right: 8px;
+        margin-left: auto;
     }
 }
 
 @media (max-width:780px){
 
-    /* Ocultás lo que ya tenés */
-    .icono, .Login, .navbar-item, .categorias{
+    /* Solo ocultamos icono y login, NO lo demás */
+    .icono, .Login{
         display: none !important;
     }
 
-    /* Asegura que el botón se vaya a la derecha de la navbar */
+    /* Mantenemos navbar-items visibles dentro del collapse */
+    .navbar-item, .categorias {
+        display: block !important;
+    }
+
+   
     .navbarMedia{
         margin-left: auto !important;
-        position: fixed;
-        display: block;
-        margin-right: 0 !important;
-        order: 100; /* lo manda al final del flex */
+        position: fixed !important;
+        right: 0 !important;
+        top: 10!important;
+        order: 100; 
     }
+
 }
+

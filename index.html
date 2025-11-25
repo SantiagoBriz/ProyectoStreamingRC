@@ -1,15 +1,151 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  
-  
-  </head>
-  <body>
-    <h1>Hello, world!</h1>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/navbar.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./css/error.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-md p-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="">
+        <span><img class="solvix" src="../assets/image/Logo_SOLVIX_azul.jpg" alt="LOGO solvix"></span>
+      </a>
+      <button class="navbarMedia navbar-toggler bg-light border border-white  " type="button" data-bs-toggle="collapse"
+        data-bs-target="#Menu" aria-controls="Menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center me-4" id="Menu">
+        <ul class="navbar-nav">
+          <li class="navbar-item">
+            <a class="nav-link active" href="">Inicio</a>
+          </li>
+          <li class="navbar-item">
+            <a class="nav-link active" href="">Peliculas</a>
+          </li>
+          <li class="navbar-item">
+            <a class="nav-link active" href="">Series</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle categorias" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Categorías</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="../pages/categoriaCF.html">Ciencia Ficción</a></li>
+              <li><a class="dropdown-item" href="../pages/categoriaComedio.html">Comedia</a></li>
+            </ul>
+          </li>
+          <li class="navbar-item me-3">
+            <i class="bi bi-person-fill fs-3 text-light me-2 icono"></i>
+            <a class="nav-link active Login" href="../pages/login.html">Login</a>
+          </li>
+          <form class="d-flex" role="search">
+            <input class="form-control me-3" type="search" placeholder="Explora.." aria-label="Search" />
+            <button class="btn btn-outline-me-3" type="submit">Buscar</button>
+          </form>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </nav>
+  <!--  -->
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+       <img src="./assets/image/Ciencia-FIccion/marvel1.jpg" class="d-block w-100" alt="Marvel">
+        <div class="hero-texto">
+          <h1>Marvel: Infinity War</h1>
+          <p>Las últimas batallas.</p>
+          <a href="./pages/error.html"><button class="btn btn-light">Ver película</button></a>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="carousel-item">
+        <img src="./assets/image/Ciencia-FIccion/oscar8.jpeg" class="d-block w-100" alt="Oscar8">
+        <div class="hero-texto">
+          <h1>La caza del dragón</h1>
+          <p>Precuela de Juego de Tronos.</p>
+          <a href="./pages/detalleSeries.html"><button class="btn btn-light">Ver T1 E1</button></a>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="carousel-item">
+        <img src="./assets/image/Comedia/Clasicos1.jpeg" class="d-block w-100" alt="Clasicos1">
+        <div class="hero-texto">
+          <h1>El diablo viste a la moda</h1>
+          <p>Mirá la pelicula completa, ya mismo en Solvix.</p>
+          <a href="./pages/detallesPeli.html"><button class="btn btn-light">Ver más</button></a>
+        </div>
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <footer>
+    <div class="footer-col">
+      <h3>Logo</h3>
+      <p class="textP">Innovación, tecnología y entretenimiento en un solo lugar. Tu experiencia digital.</p>
+      <div class="footer-bottom1">
+        © 2025 Solvix. Todos los derechos reservados.
+      </div>
+
+    </div>
+
+    <div class="Footercontainer">
+      <div class="footer-col footer-links">
+        <h3>Enlaces</h3>
+        <a href="#">Servicios</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+      </div>
+
+      <div class="footer-col footer-links">
+        <h3>Soporte</h3>
+        <a href="#">Centro de ayuda</a>
+        <a href="#">Términos y condiciones</a>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <p>Recibí novedades y promociones exclusivas de Solvix.</p>
+    </div>
+    <div class="footer-bottom2">
+      © 2025 Solvix. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
 </html>
