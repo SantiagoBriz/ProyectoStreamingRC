@@ -40,42 +40,94 @@ input{
   display: flex;
   justify-content: end;
 }
+    body{ 
+        background: var(--background-gradiant); 
+        min-height:100vh; }
 
-.form-control::placeholder{
-    color: snow !important;
+    .solvix{ 
+        height:60px; border-radius:100%; 
+        object-fit:cover; }
 
-}
-
-@media (min-width:430px){
-    .icono, .Login{
-        display: none;
+    /* ---- NAVBAR LAYOUT ---- */
+    .navbar{
+      background-color: rgba(0,0,0,0.5);
+      padding: 1rem 1.25rem;
     }
 
-    .navbarMedia{
-        margin-left: auto;
-    }
-}
-
-@media (max-width:780px){
-
-    /* Solo ocultamos icono y login, NO lo demás */
-    .icono, .Login{
-        display: none !important;
+    /* Convert container to flex row to control left/center/right without "auto" */
+    .navbar .container-fluid{
+      display: flex;
+      justify-content: space-between; /* left brand / center menu / right items */
+      align-items: center;
+      gap: 1rem;
     }
 
-    /* Mantenemos navbar-items visibles dentro del collapse */
-    .navbar-item, .categorias {
-        display: block !important;
+    /* Make collapse area centered visually */
+    .navbar-collapse {
+      display: flex;
+      justify-content: center;
+      flex: 1 1 600px; /* allow it to grow/shrink but not use auto */
     }
 
-   
-    .navbarMedia{
-        margin-left: auto !important;
-        position: fixed !important;
-        right: 0 !important;
-        top: 10!important;
-        order: 100; 
+    .navbar-nav{
+      display: flex;
+      gap: .5rem;
+      align-items: center;
     }
 
-}
+    .navbar-brand, .nav-link, .btn{
+      color: var(--text-color-secondary) !important;
+    }
+    .nav-link:hover, .btn:hover{ color: var(--text-color-primary) !important; transition:.2s ease; }
 
+    /* ---- RIGHT ITEMS (desktop) ---- */
+    .right-items{
+      display: none; /* hidden by default, shown on large screens */
+      align-items: center;
+      gap: .5rem;
+    }
+    .right-items .icono{ display:inline-flex; align-items:center; }
+
+    /* Collapse-specific login (for mobile) */
+    .in-collapse-login{ display: inline-block; }
+
+    /* Search styles */
+    .form-control::placeholder{ color: snow !important; }
+    input.form-control{ background-color: var(--background-color-light) !important; border:1px solid white !important; }
+
+    .btn-search{
+      background-color: var(--background-color-light) !important;
+      border: 1px solid white !important;
+    }
+
+    /* -------------------------
+       RESPONSIVE SHOW/HIDE RULES
+       ------------------------- */
+
+    /* Large screens: show right-items */
+    @media (min-width: 992px){
+      .right-items{ display: flex !important; }
+      /* keep the collapse visible (but not toggler) */
+      .navbar-toggler{ display: none !important; }
+      .collapse.navbar-collapse{ display: flex !important; }
+      /* Hide the login inside the collapse (we show the right-items one instead) */
+      .in-collapse-login{ display: none !important; }
+    }
+
+    /* Medium & small: hide right-items, show toggler and collapse content */
+    @media (max-width: 991px){
+      .right-items{ display: none !important; } /* ensure hidden */
+      .navbar-collapse{ justify-content: flex-start; } /* menu flows from left inside collapse */
+      .in-collapse-login{ display: inline-block !important; } /* show login inside collapsed menu */
+      /* Make toggler visible and fixed to right-top */
+      .navbar-toggler{
+        position: fixed;
+        right: 15px;
+        top: 12px;
+        z-index: 1050;
+      }
+    }
+
+    /* tiny polish */
+    .me-3{ margin-right: .75rem !important; }
+    .fs-3{ font-size: 1.6rem !important; }
