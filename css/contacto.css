@@ -3,3 +3,155 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+:root {
+    --color-primary: #0a1931;
+    --color-secondary: #000000;
+    --background-color-dark: #252422;
+    --background-color-light: #474842;
+    --text-color-secondary: #ccc6ba;
+    --text-color-primary: #fffdf1;
+    --background-gradiant: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
+    --font-primary: "Stack Sans Text", sans-serif;
+    --font-secondary: "Roboto";
+    --border-radius: 8px;
+}
+
+body {
+    margin: 0;
+    background: var(--color-secondary);
+    font-family: var(--font-primary);
+    color: var(--text-color-primary);
+}
+
+.h1 {
+    width: 100%;
+    padding: 20px 40px;
+    background: var(--color-primary);
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.contact-wrapper {
+    width: 100%;
+    max-width: 450px;
+    margin: 60px auto;
+    background: var(--background-color-dark);
+    padding: 40px 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid #202020;
+}
+
+.contact-wrapper h2 {
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: var(--text-color-primary);
+    text-align: center;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: var(--text-color-secondary);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: var(--border-radius);
+    border: none;
+    background: var(--background-color-light);
+    color: var(--text-color-primary);
+    font-size: 15px;
+    outline: none;
+}
+
+textarea {
+    height: 130px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #b9b6ac;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: var(--color-primary);
+    color: var(--text-color-primary);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #102543;
+}
+
+.company-info {
+    margin-top: 25px;
+    padding: 20px;
+    background: var(--background-color-light);
+    border-radius: var(--border-radius);
+    color: var(--text-color-primary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.company-info h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: var(--text-color-secondary);
+}
+
+/* Tablets */
+@media (max-width: 780px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar h1 {
+        font-size: 26px;
+    }
+
+    .contact-wrapper {
+        margin-top: 40px;
+        padding: 30px 20px;
+    }
+}
+
+/* Teléfonos medianos */
+@media (max-width: 480px) {
+    .navbar h1 {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .contact-wrapper {
+        padding: 25px 18px;
+        margin-top: 30px;
+    }
+
+    .contact-wrapper h2 {
+        font-size: 22px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
