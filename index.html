@@ -11,48 +11,55 @@
   <link rel="stylesheet" href="./css/footer.css">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./css/error.css">
+  <link rel="stylesheet" href="./css/categoriaCF.css">
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-md p-4">
+<nav class="navbar navbar-expand-md">
     <div class="container-fluid">
-      <a class="navbar-brand" href="">
-        <span><img class="solvix" src="../assets/image/Logo_SOLVIX_azul.jpg" alt="LOGO solvix"></span>
+     
+      <a class="navbar-brand" href="../index.html">
+        <img class="solvix" src="../assets/image/Logo_SOLVIX_azul.jpg" alt="LOGO solvix">
       </a>
-      <button class="navbarMedia navbar-toggler bg-light border border-white  " type="button" data-bs-toggle="collapse"
-        data-bs-target="#Menu" aria-controls="Menu" aria-expanded="false" aria-label="Toggle navigation">
+
+  
+      <button class="navbar-toggler bg-light border border-white" type="button" data-bs-toggle="collapse" data-bs-target="#Menu" aria-controls="Menu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse justify-content-center me-4" id="Menu">
+
+      <div class="collapse navbar-collapse" id="Menu">
         <ul class="navbar-nav">
-          <li class="navbar-item">
-            <a class="nav-link active" href="">Inicio</a>
-          </li>
-          <li class="navbar-item">
-            <a class="nav-link active" href="">Peliculas</a>
-          </li>
-          <li class="navbar-item">
-            <a class="nav-link active" href="">Series</a>
-          </li>
+          <li class="nav-item"><a class="nav-link active" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../pages/error.html">Peliculas</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../pages/error.html">Series</a></li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle categorias" href="#" role="button" data-bs-toggle="dropdown"
-              aria-expanded="false">Categorías</a>
+            <a class="nav-link dropdown-toggle categorias" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="../pages/categoriaCF.html">Ciencia Ficción</a></li>
               <li><a class="dropdown-item" href="../pages/categoriaComedio.html">Comedia</a></li>
             </ul>
           </li>
-          <li class="navbar-item me-3">
-            <i class="bi bi-person-fill fs-3 text-light me-2 icono"></i>
-            <a class="nav-link active Login" href="../pages/login.html">Login</a>
+
+      
+          <li class="nav-item in-collapse-login">
+            <a class="nav-link" href="../pages/login.html"><i class="bi bi-person-fill fs-4 me-2"></i>Login</a>
           </li>
-          <form class="d-flex" role="search">
-            <input class="form-control me-3" type="search" placeholder="Explora.." aria-label="Search" />
-            <button class="btn btn-outline-me-3" type="submit">Buscar</button>
-          </form>
+
+         
+          <li class="nav-item">
+            <form class="d-flex my-2" role="search">
+              <input class="form-control me-2" type="search" placeholder="Explora.." aria-label="Search" />
+              <button class="btn btn-search" type="submit">Buscar</button>
+            </form>
+          </li>
         </ul>
       </div>
-    </div>
+
+     
+      <div class="right-items">
+        <i class="bi bi-person-fill fs-3 text-light icono"></i>
+        <a class="nav-link Login" href="../pages/login.html">Login</a>
+      </div>
     </div>
   </nav>
   <!--  -->
@@ -110,6 +117,39 @@
       <span class="visually-hidden">Next</span>
     </button>
   </div>
+
+  <p class=" titulo text-center">Peliculas y series perfectas para vos!</p>
+  <p class="titulosPeliculas">Nominadas al oscar</p>
+  <div class="contenedorImagenes">
+    <a href="../pages/detalleSeries.html"><img src="../assets/image/Ciencia-FIccion/oscar8.jpeg" class="imagen img-fluid" alt="oscar8"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/oscar1.jpg" class="imagen img-fluid" alt="oscar1"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/oscar3.jpg" class=" imagen imagenNone img-fluid" alt="oscar3"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/oscar4.jpg" class=" imagen imagenNone img-fluid" alt="oscar4"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/oscar5.jpg" class=" imagen imagenNone imagenNone1 img-fluid rounded float-start" alt="oscar5"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/oscar6.jpeg" class=" imagen imagenNone imagenNone1 img-fluid rounded float-start" alt="oscar6"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/oscar7.jpeg" class=" imagen imagenNone imagenNone1 img-fluid rounded float-start" alt="oscar7"></a>
+  </div>
+  <p class="titulosPeliculas tituloMarvel">Para ti</p>
+  <div class="contenedorImagenes">
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main1.jpeg" class=" imagen img-fluid" alt="main1"></a>
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main2.jpeg" class=" imagen img-fluid" alt="main2"></a>
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main3.jpeg" class=" imagen imagenNone img-fluid" alt="main3"></a>
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main4.jpeg" class="imagen imagenNone  img-fluid rounded float-start" alt="main4"></a>
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main5.jpeg" class="imagen imagenNone imagenNone1 img-fluid rounded float-start" alt="main5"></a>
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main6.jpeg" class="imagen imagenNone imagenNone1 img-fluid rounded float-start" alt="main6"></a>
+    <a href="../pages/error.html"><img src="./assets/image/Principal/main7.jpeg" class="imagen imagenNone imagenNone1 img-fluid rounded float-start" alt="main7"></a>
+  </div>
+  <p class="titulosPeliculas">DC</p>
+  <div class="contenedorImagenes">
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC1.jpg" class="imagen img-fluid" alt="DC1"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC2.jpg" class="imagen img-fluid" alt="DC2"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC3.jpg" class="imagen imagenNone img-fluid" alt="DC3"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC4.jpg" class="imagen imagenNone img-fluid" alt="DC4"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC5.jpg" class="imagen imagenNone imagenNone1 img-fluid" alt="DC5"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC6.jpeg" class="imagen imagenNone imagenNone1 img-fluid" alt="DC6"></a>
+    <a href="../pages/error.html"><img src="../assets/image/Ciencia-FIccion/DC7.jpeg" class="imagen imagenNone imagenNone1 img-fluid" alt="DC7"></a>
+  </div>
+
   <footer>
     <div class="footer-col">
       <h3>Logo</h3>

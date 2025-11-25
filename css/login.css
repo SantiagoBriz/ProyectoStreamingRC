@@ -34,7 +34,7 @@ body {
     justify-content: center;
     background-color: var(--background-color-dark) ;
     width: 400px;
-    height: 650px;
+    height: 700px;
     padding: 30px;
     margin-top: 50px;
     border-radius: 10px;
@@ -126,6 +126,7 @@ hr{
 /* ACA MODIFICO TODO LO DEL MODAL DE REGISTRARSE */
 
 .contenedorModal{
+    margin-top: 50px;
     background: #0A1931;
     background: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
 }
@@ -151,7 +152,11 @@ hr{
     display: none;
 }
 
-
+.pag{
+    text-decoration: none; 
+    color: var(--text-color-secondary);
+    margin-left: 110px;
+}
 
 
 @media (max-width: 425px){
