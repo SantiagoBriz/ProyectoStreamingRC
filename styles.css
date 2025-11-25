@@ -1,5 +1,83 @@
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.carousel-item {
+  position: relative;
+  height: 500px;
+}
+
+
+.carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(0.55); 
+}
+
+.hero-texto {
+  position: absolute;
+  top: 20%;
+  left: 5%;
+  color: #fff;
+  max-width: 450px;
+  z-index: 5;
+}
+
+
+.hero-texto > h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+
+.hero-texto > p {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.hero-texto button {
+    background-color: rgba(255,255,255,0.85);
+    color: #000;
+    font-weight: 600;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+}
+
+.hero-texto button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+a {
+    color: inherit !important;     
+    text-decoration: none !important;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #fff !important;  /* puntitos blancos */
+}
+
+.carousel-indicators .active {
+    background-color: #bbb !important;  /* puntito activo gris claro */
+}
+
+
+@media (max-width: 780px) {
+  .carousel-item {
+    height: 300px;
+  }
+
+  .hero-texto h1 {  
+    font-size: 2rem;
+  }
+
+  .hero-texto p {
+    font-size: 0.95rem;
+  }
 }
