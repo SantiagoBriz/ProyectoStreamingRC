@@ -4,6 +4,19 @@
   box-sizing: border-box;
 }
 
+:root {
+    --color-primary: #0a1931;
+    --color-secondary: #000000;
+    --background-color-dark: #252422;
+    --background-color-light: #474842;
+    --text-color-secondary: #ccc6ba;
+    --text-color-primary: #fffdf1;
+    --background-gradiant: linear-gradient(90deg, rgba(10, 25, 49, 1) 0%, rgba(74, 127, 167, 1) 50%, rgba(37, 36, 34, 1) 100%);
+    --font-primary: "Stack Sans Text", sans-serif;
+    --font-secondary: "Roboto";
+    --border-radius: 8px;
+
+}
 
 .carousel-item {
   position: relative;
@@ -67,6 +80,35 @@ a {
     background-color: #bbb !important;  /* puntito activo gris claro */
 }
 
+.banner-promocion{
+    background: linear-gradient(135deg, rgba(10, 25, 49, 1), #ffb347);
+    color: #fff;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.banner-promocion h2{
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.btn-banner{
+    background: var(--text-color-primary);
+    color: var(--color-primary);
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.btn-banner:hover{
+    background: #ffe3c2;
+}
 
 @media (max-width: 780px) {
   .carousel-item {
@@ -80,4 +122,19 @@ a {
   .hero-texto p {
     font-size: 0.95rem;
   }
+}
+
+@media (max-width: 480px){
+    .banner-promocion{
+        padding: 1.2rem;
+    }
+
+    .banner-promocion h2{
+        font-size: 20px;
+    }
+ 
+    .btn-banner{
+        width: 80%;
+        padding: .9rem;
+    }
 }
